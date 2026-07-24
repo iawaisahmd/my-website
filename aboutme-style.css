@@ -1,0 +1,59 @@
+/* aboutme-style.css */
+
+/* Page Style */
+body {
+    background-color: #f4f8fc;
+    color: #333333;
+    font-family: Arial, Verdana, sans-serif;
+    margin: 20px;
+    line-height: 1.6;
+}
+
+/* Main Heading */
+h1 {
+    color: #003366;
+    font-family: Georgia, "Times New Roman", serif;
+    text-align: center;
+    border-bottom: 2px solid #003366;
+    padding-bottom: 10px;
+}
+
+/* Subheadings */
+h2 {
+    color: #006699;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+/* Paragraphs */
+p {
+    font-size: 16px;
+}
+
+/* Lists */
+ul, ol {
+    font-size: 15px;
+}
+
+/* Links */
+a {
+    color: #cc0000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #ff6600;
+    text-decoration: underline;
+}
+
+/* Images */
+img {
+    border: 3px solid #666666;
+    padding: 5px;
+    margin: 10px;
+}
+
+/* Bold Text */
+strong {
+    color: #990000;
+}
